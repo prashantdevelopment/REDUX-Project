@@ -1,14 +1,17 @@
 
 import { Route, Routes } from 'react-router-dom'
-import Products from '../pages/Products'
-import Login from '../pages/Login'
-import Register from '../pages/Register'
-import CreateProduct from '../pages/admin/CreateProduct'
-import ProductDetails from '../pages/admin/ProductDetails'
-import UserProfile from '../pages/users/UserProfile'
-import PageNotFound from '../pages/PageNotFound'
-import AuthWrapper from './AuthWrapper'
-import Cart from '../pages/Cart'
+import { lazy } from 'react'
+
+const Register= lazy(() => import('../pages/Register'))
+const Login= lazy(() => import('../pages/Login'))
+const Products= lazy(() => import('../pages/Products'))
+
+const UserProfile= lazy(() => import('../pages/users/UserProfile'))
+const CreateProduct = lazy(() => import('../pages/admin/CreateProduct'))
+const ProductDetails = lazy(() => import('../pages/admin/ProductDetails'))
+const PageNotFound = lazy(() => import('../pages/PageNotFound'))
+const AuthWrapper = lazy(() => import('./AuthWrapper'))
+const Cart = lazy(() => import('../pages/Cart'))
 
 
 const Mainroutes = () => {
