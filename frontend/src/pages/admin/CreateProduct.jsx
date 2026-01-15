@@ -13,7 +13,7 @@ const CreateProduct = () => {
    const CreateProfileHandler = (product) => {
         product.id =nanoid()
         console.log(product);
-        navigate("/products")
+        navigate("/")
         dispatch(asynccreateproduct(product));
    }
   return (

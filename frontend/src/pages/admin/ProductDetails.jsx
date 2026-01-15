@@ -33,7 +33,7 @@ const ProductDetails = () => {
 
   const DeleteHandler = ( ) => {
      dispatch(asyncdeleteproduct(id));
-    navigate("/products");
+    navigate("/");
   }
   return product ? (
     <>

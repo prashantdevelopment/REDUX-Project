@@ -1,7 +1,7 @@
 {
   "users": [
     {
-      "id": "Yvh5enYrJ5YoxhKHacm6H",
+      "id": "-8kkbpP0hQmr1FYdVgoEE",
       "username": "Prashant",
       "email": "srade.prashant@gmail.com",
       "password": "12345",
@@ -10,6 +10,102 @@
     }
   ],
   "products": [
+    {
+      "id": "MwZz4vkDAxorv5QPpAknU",
+      "image": "https://images.unsplash.com/photo-1762115960405-be316e817080?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw0fHx8ZW58MHx8fHx8",
+      "title": "Hello",
+      "price": "155",
+      "description": "",
+      "category": ""
+    },
+    {
+      "id": "DqX1o3b1b0r5v3YJ4xWQz",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwzfHx8ZW58MHx8fHx8",
+      "title": "Smart Watch",
+      "price": "100",
+      "description": "A smart watch with various features including fitness tracking, notifications, and customizable watch faces Hello",
+      "category": "Electronics"
+    },
+    {
+      "id": "LkY3p9J2N8r4v1XW2bVtS",
+      "image": "https://images.unsplash.com/photo-1512499617640-c2f999018b72?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw1fHx8ZW58MHx8fHx8",
+      "title": "Running Shoes",
+      "price": "120",
+      "description": "Lightweight running shoes designed for comfort and performance, suitable for all types of runners.",
+      "category": "Footwear"
+    },
+    {
+      "id": "QwR7t6Y5Z3r2v9KJ1mNcL",
+      "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw2fHx8ZW58MHx8fHx8",
+      "title": "Wireless Headphones",
+      "price": "150",
+      "description": "Noise-cancelling wireless headphones with high-fidelity sound and long battery life.",
+      "category": "Electronics"
+    },
+    {
+      "id": "TzU8v3N4K1r5v2XW9bYqP",
+      "image": "https://images.unsplash.com/photo-1503602642458-232111445657?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw0fHx8ZW58MHx8fHx8",
+      "title": "Leather Wallet",
+      "price": "45",
+      "description": "Premium leather wallet with multiple compartments for cards and cash, designed for durability and style.",
+      "category": "Accessories"
+    },
+    {
+      "id": "VbX9p2J3M6r8v4YQ1nWdS",
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw1fHx8ZW58MHx8fHx8",
+      "title": "Sunglasses",
+      "price": "80",
+      "description": "Stylish sunglasses with UV protection and polarized lenses, perfect for outdoor activities.",
+      "category": "Accessories"
+    },
+    {
+      "id": "WcY2q4K5N9r1v7XJ3bVtT",
+      "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw2fHx8ZW58MHx8fHx8",
+      "title": "Backpack",
+      "price": "70",
+      "description": "Durable backpack with multiple compartments, designed for travel and everyday use.",
+      "category": "Bags"
+    },
+    {
+      "id": "XdZ3r5L6P2r9v8YQ4nWeU",
+      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw0fHx8ZW58MHx8fHx8",
+      "title": "Digital Camera",
+      "price": "300",
+      "description": "High-resolution digital camera with advanced features for professional photography.",
+      "category": "Electronics"
+    },
+    {
+      "id": "YeA4s6M7Q3r2v5XJ6bVtV",
+      "image": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw1fHx8ZW58MHx8fHx8",
+      "title": "Fitness Tracker",
+      "price": "60",
+      "description": "Wearable fitness tracker that monitors heart rate, steps, and sleep patterns.",
+      "category": "Electronics"
+    },
+    {
+      "id": "ZfB5t7N8R4r3v6YQ7nWfV",
+      "image": "https://images.unsplash.com/photo-1495121605193-b116b5b09a9c?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw2fHx8ZW58MHx8fHx8",
+      "title": "Coffee Maker",
+      "price": "85",
+      "description": "Automatic coffee maker with programmable settings for brewing the perfect cup of coffee.",
+      "category": "Home Appliances"
+    },
+    {
+      "id": "AgC6u8O9S5r4v7YQ8nWgW",
+      "image": "https://images.unsplash.com/photo-1503602642458-232111445657?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw0fHx8ZW58MHx8fHx8",
+      "title": "Electric Kettle",
+      "price": "40",
+      "description": "Fast-boiling electric kettle with automatic shut-off and boil-dry protection.",
+      "category": "Home Appliances"
+    },
+    {
+      "id": "BhD7v9P0T6r5v8YQ9nWhX",
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw1fHx8ZW58MHx8fHx8",
+      "title": "Gaming Mouse",
+      "price": "55",
+      "description": "Ergonomic gaming mouse with customizable buttons and RGB lighting.",
+      "category": "Electronics"
+    },
     {
       "id": "MwZz4vkDAxorv5QPpAknU",
       "image": "https://images.unsplash.com/photo-1762115960405-be316e817080?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw0fHx8ZW58MHx8fHx8",
@@ -106,6 +202,5 @@
       "description": "Ergonomic gaming mouse with customizable buttons and RGB lighting.",
       "category": "Electronics"
     }
-    
   ]
 }
